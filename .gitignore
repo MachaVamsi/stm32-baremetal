@@ -1,0 +1,23 @@
+#Eclipse IDE Files
+.settings/
+.cproject
+.project
+
+
+# Build output
+Debug/
+Release/
+build/
+
+# Object files
+*.o
+*.d
+
+# Executables
+*.elf
+*.hex
+*.bin
+*.map
+
+# Temporary files
+*.launch
