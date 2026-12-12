@@ -1,7 +1,10 @@
-#ifndef GPIO_H
-#define GPIO_H
+#ifndef UART_H
+#define UART_H
 
 #include <stdint.h>
+
+extern uint8_t rxBuff[];
+extern uint8_t currIdx;
 
 void uart_enable_clock();
 void gpio_uart_config();
