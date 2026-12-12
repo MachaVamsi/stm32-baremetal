@@ -20,4 +20,4 @@ build/
 *.map
 
 # Temporary files
-*.launch
+*.launchbuild/

@@ -1,5 +1,5 @@
-#ifndef GPIO_H
-#define GPIO_H
+#ifndef SPI_H
+#define SPI_H
 
 #include <stdint.h>
 
